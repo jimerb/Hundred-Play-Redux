@@ -2,7 +2,7 @@
 
 [![Hundred Play Redux, with the illustrated king and queen of diamonds and ace of clubs](docs/images/hero.jpg)](https://hundred-play-redux.jimerb.chatgpt.site/)
 
-**[Play online on ChatGPT Sites](https://hundred-play-redux.jimerb.chatgpt.site/)** · [Download the offline game](https://github.com/jimerb/Hundred-Play-Redux/raw/refs/heads/main/Hundred-Play-Redux-Standalone.html)
+**[Play on GitHub Pages](https://jimerb.github.io/Hundred-Play-Redux/)** · [Play online on ChatGPT Sites](https://hundred-play-redux.jimerb.chatgpt.site/) · [Download the offline game](https://github.com/jimerb/Hundred-Play-Redux/raw/refs/heads/main/Hundred-Play-Redux-Standalone.html)
 
 One pair of queens, a hundred different draws. Hundred Play Redux is a browser game inspired by the multi-hand video poker cabinet. You choose what to hold once, then watch each hand draw independently. The walnut cabinet, illustrated deck and synthesized card sounds are original to this edition. Play on desktop, tablet or phone with virtual credits only.
 
